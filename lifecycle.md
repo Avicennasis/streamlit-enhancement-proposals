@@ -1,6 +1,6 @@
 # Proposal lifecycle
 
-## Stage: User Draft
+## Stage: Draft
   
 * **What this means:**
   This is a new proposal. It is not currently being considered by the committee.
@@ -16,7 +16,7 @@
   None. Anyone can do this at any time.
 
 * **What happens in this stage:**
-  1. The author forks this repo and creates a new markdown file in the `/drafts` folder, following the guidelines from `/drafts/TEMPLATE.md`.
+  1. The author forks this repo and creates a new markdown file in the `/candidates` folder, following the guidelines from `/candidates/TEMPLATE.md`.
   
      If the author would like to present the proposal for early discussion, they can post it in discuss.streamlit.io.
      However, at this stage we make no guarantees that committee members will devote any time to the proposal.
@@ -24,17 +24,17 @@
   1. At some point:
      * If the author no longer believes in this proposal, no further action needed.
      * If the author believes this is proposal should proceed to the next stage:
-        1. Author sends a PR to add proposal's md file to this repo under `/drafts`.
-        1. The PR gets tagged as "user draft"
-        1. In the next committee meeting, some of the "user draft" PRs will be discussed. 
-           * If the committee doesn't have time to discuss the proposal, it stays as a "user draft" PR for future meetings.
-           * If the committee discusses the proposal but cannot come to an agreement, it stays as a "user draft" PR for future meetings.
-           * If the committee discusses the proposal and aggrees to move on, the PR is approved, a champion is selected, and the proposal moves to **Official Draft** stage.
-           * If the committee discusses the proposal and aggrees it needs more work, the PR is closed and marked as "needs work". The proposal stays in **User Draft** stage.
+        1. Author sends a PR to add proposal's md file to this repo under `/candidates`.
+        1. The PR gets tagged as "draft for review"
+        1. In the next committee meeting, some of the "draft for review" PRs will be discussed. 
+           * If the committee doesn't have time to discuss the proposal, it stays as a "draft for review" PR for future meetings.
+           * If the committee discusses the proposal but cannot come to an agreement, it stays as a "draft for review" PR for future meetings.
+           * If the committee discusses the proposal and aggrees to move on, the PR is approved, a champion is selected, and the proposal moves to **Candidate** stage.
+           * If the committee discusses the proposal and aggrees it needs more work, the PR is closed and marked as "needs work". The proposal stays in **Draft** stage.
            * If the committee discusses the proposal and aggrees it should not continue, the PR is closed and tagged as "deprecated".
 
 
-## Stage: Official Draft
+## Stage: Candidate
   
 * **What this means:**
   The committee has strong reasons to believe this is a real problem that Streamlit should potentially solve in the next few months.
@@ -43,7 +43,7 @@
   Designing a detailed solution.
 
 * **Entrance criteria:**
-  Committee approves PR to add proposal to `/drafts`.
+  Committee approves PR to add proposal to `/candidates`.
   
 * **What happens in this stage:**
   1. The author and champion work on the proposal together. At this point, the proposal may still change significantly.
@@ -55,14 +55,14 @@
   1. At some point:
     * If the author and champion no longer believes in this proposal, move to **Deprecated**.
     * If the author and champion believes this is proposal should proceed to the next stage:
-      1. Author/champion sends a PR to move proposal from `/drafts` to `/approved`.
-      1. The PR gets tagged as "official draft" 
-      1. In the next committee meeting, some of the "official draft" PRs will be discussed.
+      1. Author/champion sends a PR to move proposal from `/candidates` to `/approved`.
+      1. The PR gets tagged as "candidate for review" 
+      1. In the next committee meeting, some of the "candidate for review" PRs will be discussed.
         One of four things can happen:
-        * If the committee doesn't have time to discuss the proposal, it stays as an "official draft" PR for future meetings.
-        * If the committee discusses the proposal but cannot come to an aggreement, it stays an "official draft" PR for future meetings.
+        * If the committee doesn't have time to discuss the proposal, it stays as an "candidate for review" PR for future meetings.
+        * If the committee discusses the proposal but cannot come to an aggreement, it stays an "candidate for review" PR for future meetings.
         * If the committee discusses the proposal and aggrees to move on, the PR is approved and the proposal moves to to **Approved Proposal** stage.
-        * If the committee discusses the proposal and aggrees it needs more work, the PR is closed and marked as "needs work". The proposal stays **Official Draft** stage.
+        * If the committee discusses the proposal and aggrees it needs more work, the PR is closed and marked as "needs work". The proposal stays **Candidate** stage.
         * If the committee discusses the proposal and aggrees it should not continue, the PR is closed and tagged as "deprecated".
 
 
