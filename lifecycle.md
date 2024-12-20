@@ -37,7 +37,7 @@
 ## Stage: Official Draft
   
 * **What this means:**
-  The committee have strong reasons to believe this is a real problem that Streamlit should potentially solve in the next few months.
+  The committee has strong reasons to believe this is a real problem that Streamlit should potentially solve in the next few months.
 
 * **Purpose of this stage:**
   Designing a detailed solution.
