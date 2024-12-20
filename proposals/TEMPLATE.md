@@ -129,4 +129,4 @@ Enter question and potential answers here.
 
 # Implementation
 
-Required. Link a github branch here.
+If you have a prototype implementation, link the Github branch for it here.
