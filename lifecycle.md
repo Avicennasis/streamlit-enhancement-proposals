@@ -8,9 +8,9 @@
 * **Purpose of this stage:** 
   To define the problem and solution spaces.
   * Make the case for an improvement.
-  * Describe the shape of some possible solutions.
   * Research how the problem is dealt with using available facilities today.
   * Research how the problem has been solved by other languages or in the library ecosystem.
+  * Describe the shape of some possible solutions, with the knowledge that this may still change significantly later on.
 
 * **Entrance criteria:**
   None. Anyone can do this at any time.
