@@ -79,6 +79,11 @@ The only interesting change to the API behavior is the interaction of `index` wi
 
 No change.
 
+## Metrics
+
+* Impact on metrics: none
+* Requires new metrics: no
+
 ## Other solutions considered
 
 <details><summary>Allow <code>index</code> to support values</summary>
