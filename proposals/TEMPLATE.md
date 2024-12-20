@@ -94,6 +94,13 @@ Cons
 * Blah   
 </details>
 
+## Metrics
+
+* Impact on metrics:
+  Is it possible this feature will any impact on existing metrics?
+  
+* Requires new metrics:
+  Should we add anything to our metrics when we introduce this feature? (Remember: we should *never* track any personally identifying information or the content of any apps or user code)
 
 ## Open questions
 
