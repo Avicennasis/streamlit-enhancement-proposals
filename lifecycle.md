@@ -16,7 +16,7 @@
   None. Anyone can do this at any time.
 
 * **What happens in this stage:**
-  1. The author forks this repo and creates a new markdown file in the `/drafts/` folder, following the guidelines from `/drafts/TEMPLATE.md`.
+  1. The author forks this repo and creates a new markdown file in the `/drafts` folder, following the guidelines from `/drafts/TEMPLATE.md`.
   
      If the author would like to present the proposal for early discussion, they can post it in discuss.streamlit.io.
      However, at this stage we make no guarantees that committee members will devote any time to the proposal.
@@ -24,7 +24,7 @@
   1. At some point:
      * If the author no longer believes in this proposal, no further action needed.
      * If the author believes this is proposal should proceed to the next stage:
-        1. Author sends a PR to add proposal's md file to this repo under `/drafts/`.
+        1. Author sends a PR to add proposal's md file to this repo under `/drafts`.
         1. The PR gets tagged as "user draft"
         1. In the next committee meeting, some of the "user draft" PRs will be discussed. 
            * If the committee doesn't have time to discuss the proposal, it stays as a "user draft" PR for future meetings.
@@ -43,7 +43,7 @@
   Designing a detailed solution.
 
 * **Entrance criteria:**
-  Committee approves PR to add proposal to `/drafts/`.
+  Committee approves PR to add proposal to `/drafts`.
   
 * **What happens in this stage:**
   1. The author and champion work on the proposal together. At this point, the proposal may still change significantly.
@@ -55,7 +55,7 @@
   1. At some point:
     * If the author and champion no longer believes in this proposal, move to **Deprecated**.
     * If the author and champion believes this is proposal should proceed to the next stage:
-      1. Author/champion sends a PR to move proposal from `/drafts/` to `/approved/`.
+      1. Author/champion sends a PR to move proposal from `/drafts` to `/approved`.
       1. The PR gets tagged as "official draft" 
       1. In the next committee meeting, some of the "official draft" PRs will be discussed.
         One of four things can happen:
@@ -76,10 +76,10 @@
   To signal to an engineer that they can start to work on this.
 
 * **Entrance criteria:**
-  Committee approves the PR to add this proposal to `/approved/`
+  Committee approves the PR to add this proposal to `/approved`
    
 * **What happens in this stage:**
-  1. Committee approves the PR to add this proposal to `/approved/`
+  1. Committee approves the PR to add this proposal to `/approved`
   1. At some point, someone starts working on the implementation.
   1. The implementor sends out a PR.
   1. Someone from the reviewing team reviews the PR. (Code review and review of the actual product behavior)
