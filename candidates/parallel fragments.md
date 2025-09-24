@@ -194,6 +194,8 @@ With parallel fragments, the execution flow of the app would look like this:
 
 ```mermaid
 flowchart
+	s1@{ label: "slider1" }
+	s2@{ label: "slider2" }
 	l1@{ label: "load_user_growth" }
 	l2@{ label: "load_revenue_growth" }
 	l3@{ label: "load_expenses_growth" }
@@ -205,9 +207,11 @@ flowchart
 	d9@{ label: "draw_expenses_growth_line_chart" }
 	startCircle@{ shape: "circle", label: "Start" }
 	endCircle@{ shape: "circle", label: "End" }
-	startCircle --> l1
-	startCircle --> l2
-	startCircle --> l3
+	startCircle --> s1
+	startCircle --> s2
+	s1 --> l1
+	s2 --> l2
+	s2 --> l3
 	l1 --> t4
 	l2 --> t5
 	l3 --> t6
@@ -217,6 +221,8 @@ flowchart
 	d7 --> endCircle
 	d8 --> endCircle
 	d9 --> endCircle
+	style s1 fill:#e0f2fe
+	style s2 fill:#e0f2fe
 	style l1 fill:#fce7f3
 	style l2 fill:#fce7f3
 	style l3 fill:#fce7f3
