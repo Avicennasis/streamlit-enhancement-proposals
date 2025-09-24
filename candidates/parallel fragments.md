@@ -127,7 +127,7 @@ for Question 2.
 
 ## **Non-goals**
 
-- It it not necessary to cover _all_ use cases
+- Covering every possible scenario.
 
 
 # Proposed solution
@@ -241,7 +241,7 @@ flowchart
 
 How should we declare that a given fragment can be executed in a parallel thread?
 
-<details><summary>**Option 1: New keyword argument**</summary>
+<details><summary><strong>Option 1: New keyword argument</strong></summary>
 
 ```py
 st.fragment(func=None, *, run_every=None, parallelize=True)
@@ -273,7 +273,7 @@ st.fragment(func=None, *, run_every=None, parallelize=True)
 
 </details>
 
-<details><summary>**Option 2: New decorator**</summary>
+<details><summary><strong>Option 2: New decorator</strong></summary>
 
 ```py
 st.parallel_fragment(func=None, *, run_every=None)
@@ -302,7 +302,7 @@ st.parallel_fragment(func=None, *, run_every=None)
 
 </details>
 
-<details><summary>**Option 3: Async def** ✅ <strong>CURRENT FAVORITE</strong></summary>
+<details><summary><strong>Option 3: Async def ✅ CURRENT FAVORITE</strong></summary>
 
 With this option, there would be no change to the `@st.fragment` signature:
 
