@@ -1,6 +1,6 @@
 # Summary
 
-2-3 sentence summary of the proposal.
+A 2-3 sentence summary of the proposal.
 
 # Background
 
@@ -12,7 +12,7 @@ A description of the problem you're trying to solve with this. Describe the prob
 from user's perspective, include current workarounds/hacks (if any), and any additional
 context. List example apps, Github issues, and forum threads.
 
-## Goals
+### Goals
 
 Describe product requirements for this feature. Bullets below are only examples, feel free to change or remove!
 
@@ -20,9 +20,11 @@ Describe product requirements for this feature. Bullets below are only examples,
 - [Example] To support pan/zoom
 - [Example] To time-box this work to 3 eng sprints.
 
-## **Non-goals**
+### **Non-goals**
 
-- [Example] To support click events on 3D flootplans
+Write typical things people may ask for but you believe should not be a part of this proposal.
+
+- [Example] To support click events on 3D floorplans
 - [Example] To support fly-throughts
 - [Example] To make the underlying 3D engine configurable in any way (via config.toml or similar)
 
@@ -65,44 +67,44 @@ List alternatives you considered but discarded, as well as alternatives you're s
 
 Describe it here.
 
-Pros
-* Blah
+### Pros
+1. Blah
 
-Cons
-* Blah   
+### Cons
+1. Blah   
 </details>
 
 <details><summary>Idea 2: Bar ✅ <strong>CURRENT FAVORITE</strong></summary>
 
 Describe it here.
 
-Pros
-* Blah
+### Pros
+1. Blah
 
-Cons
-* Blah   
+### Cons
+1. Blah   
 </details>
 
 <details><summary>Idea 3: Baz</summary>
 
 Describe it here.
 
-Pros
-* Blah
+### Pros
+1. Blah
 
-Cons
-* Blah   
+### Cons
+1. Blah   
 </details>
 
 ## Metrics
 
-* Impact on metrics:
+### Impact on metrics 
+
+_Is it possible this feature will any impact on existing metrics?_
   
-  _Is it possible this feature will any impact on existing metrics?_
+### Requires new metrics
   
-* Requires new metrics:
-  
-  _Should we add anything to our metrics when we introduce this feature? (Remember: we should **never** track any personally identifying information or the content of any apps or user code)_
+_Should we add anything to our metrics when we introduce this feature? (Remember: we should **never** track any personally identifying information or the content of any apps or user code)_
 
 ## Open questions
 
