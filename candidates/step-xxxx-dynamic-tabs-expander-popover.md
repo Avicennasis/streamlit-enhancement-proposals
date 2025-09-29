@@ -33,13 +33,6 @@ Add an `on_change`/`rerun` parameter to expanders and tabs that enables lazy exe
 
 ## API
 
-
-Got it 👍 — thanks for clarifying. Options **2** and **3** are alternative APIs, not variations of `on_change`. Here’s the corrected API section:
-
----
-
-## API
-
 ### Option 1: Add `on_change="ignore"|"rerun"|callback`
 
 This is the same API as for selections on charts/dataframes/maps. It's in fact a similar situation: all of these elements are static and we want to allow making them interactive (i.e. trigger a rerun of the app). This API also allows adding a callback (that is getting executed before the rest of the app).
@@ -119,7 +112,6 @@ st.tabs({"A": show_tab_a, "B": show_tab_b})
 - We don't really use that pattern anywhere else though; kind of in between widgets/visualizations (which use `on_change`) and fragment/dialog (which use a decorator). 
 - Could the function automatically be a fragment, similar to `st.dialog`?
 
----
 
 ### Option 3: Function decorator
 
