@@ -23,15 +23,15 @@
  
   1. At some point:
      * If the author no longer believes in this proposal, no further action needed.
-     * If the author believes this is proposal should proceed to the next stage:
+     * If the author believes this proposal should proceed to the next stage:
         1. Author sends a PR to add proposal's md file to this repo under `/candidates`.
         1. The PR gets tagged as "draft for review"
         1. In the next committee meeting, some of the "draft for review" PRs will be discussed. 
            * If the committee doesn't have time to discuss the proposal, it stays as a "draft for review" PR for future meetings.
            * If the committee discusses the proposal but cannot come to an agreement, it stays as a "draft for review" PR for future meetings.
-           * If the committee discusses the proposal and aggrees to move on, the PR is approved, a champion is selected, and the proposal moves to **Candidate** stage.
-           * If the committee discusses the proposal and aggrees it needs more work, the PR is closed and marked as "needs work". The proposal stays in **Draft** stage.
-           * If the committee discusses the proposal and aggrees it should not continue, the PR is closed and tagged as "deprecated".
+           * If the committee discusses the proposal and agrees to move on, the PR is approved, a champion is selected, and the proposal moves to **Candidate** stage.
+           * If the committee discusses the proposal and agrees it needs more work, the PR is closed and marked as "needs work". The proposal stays in **Draft** stage.
+           * If the committee discusses the proposal and agrees it should not continue, the PR is closed and tagged as "deprecated".
 
 
 ## Stage: Candidate
@@ -53,17 +53,17 @@
      At this stage, it's common to gather feedback from some committee and/or community members. It's also common to involve a product designer to produce mockups.
 
   1. At some point:
-    * If the author and champion no longer believes in this proposal, move to **Deprecated**.
-    * If the author and champion believes this is proposal should proceed to the next stage:
+    * If the author and champion no longer believe in this proposal, move to **Deprecated**.
+    * If the author and champion believe this proposal should proceed to the next stage:
       1. Author/champion sends a PR to move proposal from `/candidates` to `/approved`.
       1. The PR gets tagged as "candidate for review" 
       1. In the next committee meeting, some of the "candidate for review" PRs will be discussed.
         One of four things can happen:
-        * If the committee doesn't have time to discuss the proposal, it stays as an "candidate for review" PR for future meetings.
-        * If the committee discusses the proposal but cannot come to an aggreement, it stays an "candidate for review" PR for future meetings.
-        * If the committee discusses the proposal and aggrees to move on, the PR is approved and the proposal moves to to **Approved Proposal** stage.
-        * If the committee discusses the proposal and aggrees it needs more work, the PR is closed and marked as "needs work". The proposal stays **Candidate** stage.
-        * If the committee discusses the proposal and aggrees it should not continue, the PR is closed and tagged as "deprecated".
+        * If the committee doesn't have time to discuss the proposal, it stays as a "candidate for review" PR for future meetings.
+        * If the committee discusses the proposal but cannot come to an agreement, it stays a "candidate for review" PR for future meetings.
+        * If the committee discusses the proposal and agrees to move on, the PR is approved and the proposal moves to **Approved Proposal** stage.
+        * If the committee discusses the proposal and agrees it needs more work, the PR is closed and marked as "needs work". The proposal stays **Candidate** stage.
+        * If the committee discusses the proposal and agrees it should not continue, the PR is closed and tagged as "deprecated".
 
 
 ## Stage: Approved Proposal

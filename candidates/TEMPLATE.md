@@ -25,7 +25,7 @@ Describe product requirements for this feature. Bullets below are only examples,
 Write typical things people may ask for but you believe should not be a part of this proposal.
 
 - [Example] To support click events on 3D floorplans
-- [Example] To support fly-throughts
+- [Example] To support fly-throughs
 - [Example] To make the underlying 3D engine configurable in any way (via config.toml or similar)
 
 
@@ -100,7 +100,7 @@ Describe it here.
 
 ### Impact on metrics 
 
-_Is it possible this feature will any impact on existing metrics?_
+_Is it possible this feature will have any impact on existing metrics?_
   
 ### Requires new metrics
   
